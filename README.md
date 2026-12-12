@@ -29,5 +29,5 @@ What I Learned :
 
 Result:
 
-*The model got 93.33% accuracy on the test data.
-*
+* The model got 93.33% accuracy on the test data.
+
