@@ -22,10 +22,12 @@ Model Results :
 * Accuracy: 93.33%
 
 What I Learned :
+
 *I loaded and explored the data, cleaned it, and separated the features from the target. 
 *Then I split it into training and test sets, scaled the features with StandardScaler and trained a KNN model with K = 3. 
 *Finally, I evaluated it and plotted a confusion matrix.
 
 Result:
+
 *The model got 93.33% accuracy on the test data.
 
